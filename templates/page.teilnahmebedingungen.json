@@ -25,16 +25,33 @@
             "image_position": 50
           }
         },
+        "heading_w4CTPJ": {
+          "type": "heading",
+          "settings": {
+            "title": "Gewinnspiel - Weihnachten 2026 ",
+            "image_width": 50,
+            "image_position": 50
+          }
+        },
+        "text_eR7Wyi": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Gewinn: 1x Haarschnitt inkl. Styling und LHM-Produktbox (individuell zusammengestellt)&nbsp;</p><p>Veröffentlichung: 09.12.2026</p><p>Teilnahmeschluss: 16.12.2026&nbsp;</p><p>Auslosung & Benachrichtigung: 17.12.2026&nbsp;</p><p><strong>Teilnahmebedingungen: Teilnahmebedingungen zum Weihnachts-Gewinnspiel&nbsp;</strong></p><p><strong>1. Veranstalter&nbsp;</strong></p><p>Langhaarmädchen Salon GmbH Kaiserstraße 45 80801 München E-Mail: salon@langhaarmaedchen.de&nbsp;</p><p><strong>2. Teilnahmezeitraum&nbsp;</strong></p><p>Das Gewinnspiel beginnt am 09.12.2026 und endet am 16.12.2026 um 23:59 Uhr (deutscher Ortszeit).&nbsp;</p><p><strong>3. Teilnahmeberechtigung&nbsp;</strong></p><p>Teilnahmeberechtigt sind alle natürlichen Personen ab 18 Jahren mit Wohnsitz in Deutschland. Die Teilnahme ist kostenlos und nicht an einen Kauf gebunden.&nbsp;</p><p><strong>4. Teilnahme am Gewinnspiel&nbsp;</strong></p><p>Um am Gewinnspiel teilzunehmen, müssen folgende Voraussetzungen erfüllt werden: Dem Instagram-Account @langhaarmaedchen_salon folgen. Das Gewinnspiel-Reel liken. Einen Herzensmenschen in den Kommentaren unter dem Gewinnspiel-Reel verlinken. Mehrfachkommentare erhöhen die Gewinnchance nicht.&nbsp;</p><p><strong>5. Gewinn&nbsp;</strong></p><p>Verlost wird ein Gutschein für einen Haarschnitt inklusive Styling im Langhaarmädchen Salon München sowie eine individuell auf die Haarbedürfnisse der Gewinnerin oder des Gewinners abgestimmte Langhaarmädchen Produktbox. Der Gutschein gilt für alle Haarlängen und ist bis einschließlich 31.12.2029 gültig. Die Einlösung erfolgt nach vorheriger Terminvereinbarung im Langhaarmädchen Salon München. Die Produktbox wird im Rahmen dieses Termins persönlich übergeben. Der Gewinn ist nicht übertragbar und eine Barauszahlung ist ausgeschlossen. Anreise-und Übernachtungskosten werden nicht übernommen.&nbsp;</p><p><strong>6. Auslosung und Gewinnbenachrichtigung&nbsp;</strong></p><p>Die Gewinnerin oder der Gewinner wird am 17.12.2026 nach dem Zufallsprinzip unter allen gültigen Teilnahmen ausgelost. Die Gewinnbenachrichtigung erfolgt ebenfalls am 17.12.2026 per Instagram Direktnachricht über den offiziellen Instagram-Account @langhaarmaedchen_salon. Erfolgt innerhalb von 72 Stunden nach der Gewinnbenachrichtigung keine Rückmeldung, wird der Gewinn erneut ausgelost.&nbsp;</p><p><strong>7. Datenschutz&nbsp;</strong></p><p>Verantwortlich für die Verarbeitung personenbezogener Daten ist die Langhaarmädchen Salon GmbH, Kaiserstraße 45, 80801 München, erreichbar unter salon@langhaarmaedchen.de. Die im Rahmen des Gewinnspiels erhobenen personenbezogenen Daten werden zur Durchführung und Abwicklung des Gewinnspiels sowie zur Gewinnbenachrichtigung verarbeitet.&nbsp;</p><p><strong>8. Hinweis zu Instagram und Facebook&nbsp;</strong></p><p>Das Gewinnspiel steht in keiner Verbindung zu Instagram oder Facebook und wird von diesen weder gesponsert noch unterstützt oder organisiert. Instagram wird im gesetzlich zulässigen Umfang von Ansprüchen im Zusammenhang mit dem Gewinnspiel freigestellt.&nbsp;</p>"
+          }
+        },
         "text_FbMB4D": {
           "type": "text",
           "settings": {
             "enlarge_text": true,
-            "text": "<p><strong>Teilnahmebedingungen zum Weihnachts-Gewinnspiel</strong></p><p><strong>1. Veranstalter</strong></p><p>Langhaarmädchen Salon GmbH</p><p>Kaiserstraße 45</p><p>80801 München</p><p>E-Mail: salon@langhaarmaedchen.de</p><p><strong>2. Teilnahmezeitraum</strong></p><p>Das Gewinnspiel beginnt am [DATUM] und endet am [DATUM] um 23:59 Uhr (deutscher</p><p>Ortszeit).</p><p><strong>3. Teilnahmeberechtigung</strong></p><p>Teilnahmeberechtigt sind alle natürlichen Personen ab 18 Jahren mit Wohnsitz in</p><p>Deutschland. Die Teilnahme ist kostenlos und nicht an einen Kauf gebunden.</p><p><strong>4. Teilnahme am Gewinnspiel</strong></p><p>Um am Gewinnspiel teilzunehmen, müssen folgende Voraussetzungen erfüllt werden:</p><p>Dem Instagram-Account @langhaarmaedchen_salon folgen.</p><p>Das Gewinnspiel-Reel liken.</p><p>Einen Herzensmenschen in den Kommentaren unter dem Gewinnspiel-Reel verlinken.</p><p>Mehrfachkommentare erhöhen die Gewinnchance nicht.</p><p><strong>5. Gewinn</strong></p><p>Verlost wird ein Gutschein für einen Haarschnitt inklusive Styling im Langhaarmädchen</p><p>Salon München sowie eine individuell auf die Haarbedürfnisse der Gewinnerin oder des</p><p>Gewinners abgestimmte Langhaarmädchen Produktbox.</p><p>Der Gutschein gilt für alle Haarlängen und ist bis zum 12.12.2029 gültig.</p>"
+            "text": "<p></p><p></p>"
           }
         }
       },
       "block_order": [
         "heading_Md7DHd",
+        "heading_w4CTPJ",
+        "text_eR7Wyi",
         "text_FbMB4D"
       ],
       "name": "Rich text",
