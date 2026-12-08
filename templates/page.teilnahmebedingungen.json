@@ -20,7 +20,7 @@
         "heading_Md7DHd": {
           "type": "heading",
           "settings": {
-            "title": "Deine Haarpflege - für Fülle im Haar und im Herzen!",
+            "title": "Teilnahmebedingungen",
             "image_width": 50,
             "image_position": 50
           }
@@ -29,7 +29,7 @@
           "type": "text",
           "settings": {
             "enlarge_text": true,
-            "text": "<p> Exklusiv in deinem dm Markt.</p>"
+            "text": "<p><strong>Teilnahmebedingungen zum Weihnachts-Gewinnspiel</strong></p><p><strong>1. Veranstalter</strong></p><p>Langhaarmädchen Salon GmbH</p><p>Kaiserstraße 45</p><p>80801 München</p><p>E-Mail: salon@langhaarmaedchen.de</p><p><strong>2. Teilnahmezeitraum</strong></p><p>Das Gewinnspiel beginnt am [DATUM] und endet am [DATUM] um 23:59 Uhr (deutscher</p><p>Ortszeit).</p><p><strong>3. Teilnahmeberechtigung</strong></p><p>Teilnahmeberechtigt sind alle natürlichen Personen ab 18 Jahren mit Wohnsitz in</p><p>Deutschland. Die Teilnahme ist kostenlos und nicht an einen Kauf gebunden.</p><p><strong>4. Teilnahme am Gewinnspiel</strong></p><p>Um am Gewinnspiel teilzunehmen, müssen folgende Voraussetzungen erfüllt werden:</p><p>Dem Instagram-Account @langhaarmaedchen_salon folgen.</p><p>Das Gewinnspiel-Reel liken.</p><p>Einen Herzensmenschen in den Kommentaren unter dem Gewinnspiel-Reel verlinken.</p><p>Mehrfachkommentare erhöhen die Gewinnchance nicht.</p><p><strong>5. Gewinn</strong></p><p>Verlost wird ein Gutschein für einen Haarschnitt inklusive Styling im Langhaarmädchen</p><p>Salon München sowie eine individuell auf die Haarbedürfnisse der Gewinnerin oder des</p><p>Gewinners abgestimmte Langhaarmädchen Produktbox.</p><p>Der Gutschein gilt für alle Haarlängen und ist bis zum 12.12.2029 gültig.</p>"
           }
         }
       },
@@ -46,84 +46,8 @@
         "margin_bottom": false
       }
     },
-    "slideshow_eUQPKL": {
-      "type": "slideshow",
-      "blocks": {
-        "image_NfBeJ6": {
-          "type": "image",
-          "settings": {
-            "top_subheading": "",
-            "title": "Haarpflege",
-            "title_size": 70,
-            "subheading": "",
-            "link": "https://www.dm.de/marken/langhaarmaedchen?appPageType=searchresult&appQuery=langhaarmaedchen&wt_mc=sea.google.text.eigenmarke-langhaarmaedchen&utm_source=goo&utm_medium=pd-sea&utm_campaign=DE_goo_pd-sea_text_pm-langhaarmaedchen_ao_sa&gad_source=1&gad_campaignid=23072849738&gbraid=0AAAAADjtun917pdaaMIIojO4u2t0YRpW7&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEsBPAJYrsqd-KCLn9nxy2oXnWvkUJU3zj75ctgguaa4IS3LsgYBKQBoCN7wQAvD_BwE",
-            "link_text": "Onlineshop",
-            "link_2": "https://www.dm.de/marken/langhaarmaedchen?appPageType=searchresult&appQuery=langhaarmaedchen&wt_mc=sea.google.text.eigenmarke-langhaarmaedchen&utm_source=goo&utm_medium=pd-sea&utm_campaign=DE_goo_pd-sea_text_pm-langhaarmaedchen_ao_sa&gad_source=1&gad_campaignid=23072849738&gbraid=0AAAAADjtun917pdaaMIIojO4u2t0YRpW7&gclid=CjwKCAjwpOfHBhAxEiwAm1SwEsBPAJYrsqd-KCLn9nxy2oXnWvkUJU3zj75ctgguaa4IS3LsgYBKQBoCN7wQAvD_BwE",
-            "link_text_2": "",
-            "color_accent": "rgba(0,0,0,0)",
-            "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/Website_Glossing_Bilder.png",
-            "overlay_opacity": 0,
-            "focal_point": "center center"
-          }
-        },
-        "image_9WDRxx": {
-          "type": "image",
-          "settings": {
-            "top_subheading": "",
-            "title": "",
-            "title_size": 67,
-            "subheading": "",
-            "link": "",
-            "link_text": "",
-            "link_2": "",
-            "link_text_2": "",
-            "color_accent": "rgba(0,0,0,0)",
-            "text_align": "vertical-center horizontal-center",
-            "image": "shopify://shop_images/Website_Produkte.png",
-            "overlay_opacity": 4,
-            "focal_point": "center center"
-          }
-        }
-      },
-      "block_order": [
-        "image_NfBeJ6",
-        "image_9WDRxx"
-      ],
-      "name": "Hero (optional slideshow)",
-      "settings": {
-        "section_height": "650px",
-        "mobile_height": "auto",
-        "parallax": true,
-        "style": "bars",
-        "arrows": true,
-        "autoplay": true,
-        "autoplay_speed": 5
-      }
-    },
     "rich_text_bqXMQX": {
       "type": "rich-text",
-      "blocks": {
-        "heading_ayY9yY": {
-          "type": "heading",
-          "settings": {
-            "title": "mit Friseurmeisterinnen entwickelt:",
-            "image_width": 36,
-            "image_position": 50
-          }
-        },
-        "text_TDiydE": {
-          "type": "text",
-          "settings": {
-            "enlarge_text": true,
-            "text": "<ul><li> <strong>über 28 Produkte in 15 Ländern</strong></li><li><strong>Pflege- & Stylingprodukte</strong></li><li><strong>Haaraccessoires</strong></li><li><strong>spezialisiert auf lange Haare</strong></li></ul>"
-          }
-        }
-      },
-      "block_order": [
-        "heading_ayY9yY",
-        "text_TDiydE"
-      ],
       "name": "Rich text",
       "settings": {
         "align_text": "center",
@@ -203,7 +127,6 @@
   "order": [
     "main",
     "rich_text_H47bhi",
-    "slideshow_eUQPKL",
     "rich_text_bqXMQX",
     "text_and_image_mYzj37",
     "text_and_image_fgR4EE",
